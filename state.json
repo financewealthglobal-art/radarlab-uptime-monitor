@@ -2,5 +2,6 @@
   "health": "worker_unavailable",
   "checkedAt": "2026-12-04T09:48:27.192Z",
   "transitionKey": "worker_unavailable:2026-12-04T09:48:27.192Z",
-  "delivery": "intent"
+  "delivery": "confirmed",
+  "receiptHash": "038811e58e629c0d5c2cba9fdf7fc09e16e3eb64d12511cb847e3f5bad2747dc"
 }
