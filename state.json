@@ -2,5 +2,6 @@
   "health": "healthy",
   "checkedAt": "2026-12-05T01:17:46.738Z",
   "transitionKey": "healthy:2026-12-05T01:17:46.738Z",
-  "delivery": "intent"
+  "delivery": "confirmed",
+  "receiptHash": "d0c3dcf34d4f007393e3531e5749846e4826e076350e5f93d51f4637875cf2cb"
 }
